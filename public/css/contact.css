@@ -1,0 +1,257 @@
+.banner-bg {
+  width: 100%;
+  height: 250px;
+  background-image: url("../assets/contact/banner.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.banner-heading {
+  color: #fff;
+  font-size: 38px;
+  font-weight: 500;
+}
+
+#communication-channel {
+  background-image: url("../assets/contact/bg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 4rem 0 1rem 0;
+  margin-bottom: -2px;
+  margin-top: -2px;
+}
+.communication-channel-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3%;
+}
+
+.info-company {
+  display: flex;
+  align-items: center;
+  padding-bottom: 2rem;
+}
+.info-company img {
+  width: 60px;
+  margin-right: 1rem;
+}
+.info-company-content h4 {
+  font-size: 18px;
+  color: #fff;
+}
+.info-company-content p {
+  color: #fff;
+  line-height: 2;
+  font-size: 15px;
+  font-weight: 200;
+}
+
+/* .info-company {
+  color: #e8e7e5;
+  margin-bottom: 2.5rem;
+}
+.info-company-name-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1.2rem;
+}
+
+.info-company h4 {
+  font-size: 18px;
+}
+.info-company p {
+  margin-left: 20px;
+  font-weight: 300;
+  line-height: 1.6;
+  font-size: 15px;
+  margin-bottom: 0;
+}
+.info-company-content {
+  display: flex;
+  align-items: center;
+}
+.info-company-content img {
+  width: 60px;
+} */
+.info-contact {
+  margin-top: 1rem;
+}
+.info-contact a {
+  text-decoration: none;
+  font-size: 15px;
+}
+.contact-item {
+  margin-left: 22px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: 0.4s;
+  cursor: pointer;
+}
+.contact-item:hover span {
+  color: #dc8983;
+}
+.contact-item:hover i,
+.contact-item:hover img {
+  transform: translateY(-5px);
+}
+.contact-item img {
+  position: relative;
+  left: -4px;
+  margin-right: 8px;
+  width: 33px;
+  transition: 0.3s;
+}
+.contact-item i {
+  width: 40px;
+  color: #dc8983;
+  font-size: 26px;
+  transition: 0.3s;
+}
+.contact-item span {
+  transition: 0.4s;
+  color: #e8e7e5;
+  font-weight: 300;
+  font-size: 18px;
+}
+.communication-channel-right {
+  margin: auto 0;
+}
+.communication-channel-map img {
+  width: 100%;
+}
+
+.form-wrapper {
+  margin-top: 2rem;
+  padding: 0rem 22rem;
+}
+.form-wrapper h4 {
+  font-size: 20px;
+  color: #e8e7e5;
+  margin-bottom: 3rem;
+}
+.form-items-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3%;
+  margin-bottom: 1.8rem;
+}
+.form-item label {
+  display: block;
+  color: #e8e7e5;
+  font-size: 12px;
+  font-weight: 300;
+  padding-bottom: 5px;
+}
+.form-item input {
+  width: 100%;
+  background: none;
+  outline: none;
+  border: 1px solid #dc8983;
+  color: #e8e7e5;
+  padding: 5px 10px;
+  font-weight: 200;
+  border-radius: 1px;
+}
+.form-item textarea {
+  width: 100%;
+  background: none;
+  outline: none;
+  border: 1px solid #dc8983;
+  color: #e8e7e5;
+  padding: 5px 10px;
+  font-weight: 200;
+  border-radius: 1px;
+}
+.form-submit {
+  text-align: center;
+}
+
+.form-submit button {
+  width: 150px;
+  background: #dc8983;
+  border: 1px solid #dc8983;
+  outline: none;
+  color: #fff;
+  font-size: 15px;
+  padding: 10px 1rem;
+  transition: 0.4s;
+  margin-top: 3rem;
+}
+.form-submit button:hover {
+  color: #dc8983;
+  border: 1px solid #dc8983;
+  background: none;
+}
+
+.google-map-address {
+  filter: grayscale(10%) invert(90%) contrast(88%);
+}
+
+@media only screen and (max-width: 1400px) {
+  .form-wrapper {
+    padding: 3rem 0 0 0;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .communication-channel-wrapper {
+    grid-template-columns: 60% 1fr;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .heading-box {
+    text-align: center;
+  }
+  .heading-underline .line {
+    left: 0 !important;
+  }
+  .communication-channel-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .info-company-name-wrapper {
+    margin-bottom: 0.5rem;
+  }
+  .info-contact {
+    margin-top: 0;
+  }
+  .communication-channel-right {
+    padding-top: 2rem;
+  }
+  .communication-channel-icon {
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+  }
+  .communication-channel-icon img {
+    width: 50px;
+  }
+  .communication-channel-icon span {
+    display: contents;
+  }
+  .form-wrapper {
+    margin-top: 3rem;
+  }
+  .form-items-wrapper {
+    grid-template-columns: 1fr;
+    margin-bottom: 0;
+  }
+  .form-item {
+    margin-bottom: 1rem;
+  }
+  .form-submit button {
+    margin-top: 0;
+  }
+}
+@media only screen and (max-width: 575px) {
+  .banner-bg {
+    height: 90vh;
+    background-image: url("../assets/contact/banner-moblie.png");
+  }
+}

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/layout/navbar.css" />
+    <link rel="stylesheet" href="./css/layout/footer.css" />
+    <link rel="stylesheet" href="./css/layout/messengercircle.css" />
+    <link rel="stylesheet" href="./css/projects.css" />
+    <link rel="stylesheet" href="./css/heading.css" />
+    <link rel="stylesheet" href="./css/common.css" />
+    <script
+      src="https://kit.fontawesome.com/cf2146b72f.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+      integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <title>Projects</title>
+  </head>
+  <body>
+    <navbar-page></navbar-page>
+
+    <section id="banner">
+      <div class="banner-bg">
+        <div data-lang="en" class="banner-heading">PROJECTS</div>
+        <div data-lang="th" class="banner-heading">โครงการ</div>
+        <div data-lang="ch" class="banner-heading">项目介绍</div>
+      </div>
+    </section>
+
+    <section id="all-project">
+      <div class="all-project-wrapper">
+        <div class="container">
+          <div class="heading-box">
+            <div data-lang="en" class="heading-underline">
+              All Project
+              <span
+                data-aos="fade-right"
+                data-aos-duration="1700"
+                class="line"
+              ></span>
+            </div>
+            <div data-lang="th" class="heading-underline">
+              รวมทุกโครงการ
+              <span
+                data-aos="fade-right"
+                data-aos-duration="1700"
+                class="line"
+              ></span>
+            </div>
+            <div data-lang="ch" class="heading-underline">
+              所有项目
+              <span
+                data-aos="fade-right"
+                data-aos-duration="1700"
+                class="line"
+              ></span>
+            </div>
+          </div>
+
+          <div data-lang="en" class="heading-underline-right">
+            <p
+              id="filterItemAll-en"
+              onclick="filterAllProject('en', 0),getAllProject()"
+            >
+              ALL
+            </p>
+            <p
+              id="filterItemAll-en"
+              onclick="filterAllProject('en', 1),getAllProject('The One Estate')"
+            >
+              THE ONE ESTATE DEVELOPMENT
+            </p>
+            <p
+              id="filterItemAll-en"
+              onclick="filterAllProject('en', 2),getAllProject('Tenthai')"
+            >
+              TENTHAI DEVELOPMENT
+            </p>
+          </div>
+
+          <div data-lang="th" class="heading-underline-right">
+            <p
+              id="filterItemAll-th"
+              onclick="filterAllProject('th', 0),getAllProject()"
+            >
+              ทั้งหมด
+            </p>
+            <p
+              id="filterItemAll-th"
+              onclick="filterAllProject('th', 1),getAllProject('The One Estate')"
+            >
+              เดอะ วัน เอสเตท ดีเวลลอปเม้นท์
+            </p>
+            <p
+              id="filterItemAll-th"
+              onclick="filterAllProject('th', 2),getAllProject('Tenthai')"
+            >
+              เท็นไทย ดีเวลลอปเม้นท์
+            </p>
+          </div>
+
+          <div data-lang="ch" class="heading-underline-right">
+            <p
+              id="filterItemAll-ch"
+              onclick="filterAllProject('ch', 0),getAllProject()"
+            >
+              所有
+            </p>
+            <p
+              id="filterItemAll-ch"
+              onclick="filterAllProject('ch', 1),getAllProject('The One Estate')"
+            >
+              力萬房地产开发有限公司
+            </p>
+            <p
+              id="filterItemAll-ch"
+              onclick="filterAllProject('ch', 2),getAllProject('Tenthai')"
+            >
+              天泰发展有限公司
+            </p>
+          </div>
+        </div>
+        <div class="vertical-line"></div>
+        <div class="container">
+          <div class="all-project-items-wrapper"></div>
+
+          <div class="view-more-btn">
+            <a data-lang="en" href="">See more >></a>
+            <a data-lang="th" href="">ดูเพิ่มเติม >></a>
+            <a data-lang="ch" href="">了解更多 >></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="past-project">
+      <div class="past-project-wrapper">
+        <div class="container">
+          <div class="heading-box">
+            <div data-lang="en" class="heading-underline">
+              Past Project
+              <span
+                data-aos="fade-right"
+                data-aos-duration="1700"
+                class="line"
+              ></span>
+            </div>
+            <div data-lang="th" class="heading-underline">
+              โครงการที่ผ่านมา
+              <span
+                data-aos="fade-right"
+                data-aos-duration="1700"
+                class="line"
+              ></span>
+            </div>
+            <div data-lang="ch" class="heading-underline">
+              历史项目
+              <span
+                data-aos="fade-right"
+                data-aos-duration="1700"
+                class="line"
+              ></span>
+            </div>
+          </div>
+          <div data-lang="en" class="heading-underline-right">
+            <p
+              id="filterItemPast-en"
+              onclick="filterPastProject('en', 0),getPastProject()"
+            >
+              All
+            </p>
+            <p
+              id="filterItemPast-en"
+              onclick="filterPastProject('en', 1),getPastProject('The One Estate')"
+            >
+              THE ONE ESTATE DEVELOPMENT
+            </p>
+            <p
+              id="filterItemPast-en"
+              onclick="filterPastProject('en', 2),getPastProject('Tenthai')"
+            >
+              TENTHAI DEVELOPMENT
+            </p>
+          </div>
+
+          <div data-lang="th" class="heading-underline-right">
+            <p
+              id="filterItemPast-th"
+              onclick="filterPastProject('th', 0),getPastProject()"
+            >
+              ทั้งหมด
+            </p>
+            <p
+              id="filterItemPast-th"
+              onclick="filterPastProject('th', 1),getPastProject('The One Estate')"
+            >
+              เดอะ วัน เอสเตท ดีเวลลอปเม้นท์
+            </p>
+            <p
+              id="filterItemPast-th"
+              onclick="filterPastProject('th', 2),getPastProject('Tenthai')"
+            >
+              เท็นไทย ดีเวลลอปเม้นท์
+            </p>
+          </div>
+
+          <div data-lang="ch" class="heading-underline-right">
+            <p
+              id="filterItemPast-ch"
+              onclick="filterPastProject('ch', 0),getPastProject()"
+            >
+              所有
+            </p>
+            <p
+              id="filterItemPast-ch"
+              onclick="filterPastProject('ch', 1),getPastProject('The One Estate')"
+            >
+              力萬房地产开发有限公司
+            </p>
+            <p
+              id="filterItemPast-ch"
+              onclick="filterPastProject('ch', 2),getPastProject('Tenthai')"
+            >
+              天泰发展有限公司
+            </p>
+          </div>
+        </div>
+        <div class="vertical-line"></div>
+
+        <div class="container">
+          <div class="past-project-items-wrapper"></div>
+
+          <div class="view-more-btn">
+            <a data-lang="en" href="">See more >></a>
+            <a data-lang="th" href="">ดูเพิ่มเติม >></a>
+            <a data-lang="ch" href="">了解更多 >></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <messenger-circle></messenger-circle>
+    <footer-page></footer-page>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/projects.js"></script>
+    <script src="./components/Navbar.js"></script>
+    <script src="./components/Footer.js"></script>
+    <script src="./components/MessengerCircle.js"></script>
+    <script src="./js/navbar.js"></script>
+    <script src="./js/footer.js"></script>
+    <script src="./js/lineOutsideContainer.js"></script>
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/i18n-language@1.0.4/i18n-language.js"
+    ></script>
+    <script>
+      const allProject = [
+        {
+          id: 1,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "BIBURY VILLAGE",
+          project_by: "The One Estate",
+        },
+        {
+          id: 2,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "KEN ATTITUDE RATTANATHIBET",
+          project_by: "The One Estate",
+        },
+        {
+          id: 3,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "The UNIQUE",
+          project_by: "Tenthai",
+        },
+        {
+          id: 4,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "BIBURY VILLAGE",
+          project_by: "The One Estate",
+        },
+        {
+          id: 5,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "KEN ATTITUDE RATTANATHIBET",
+          project_by: "The One Estate",
+        },
+        {
+          id: 6,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "The UNIQUE",
+          project_by: "Tenthai",
+        },
+        {
+          id: 7,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "BIBURY VILLAGE",
+          project_by: "The One Estate",
+        },
+        {
+          id: 8,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "KEN ATTITUDE RATTANATHIBET",
+          project_by: "The One Estate",
+        },
+        {
+          id: 9,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "The UNIQUE",
+          project_by: "Tenthai",
+        },
+      ];
+      function getAllProject(filter = "") {
+        const allProjectWrapper = document.querySelector(
+          ".all-project-items-wrapper"
+        );
+        let projectFilter = [];
+        if (filter) {
+          projectFilter = allProject.filter(
+            (project) => project.project_by === filter
+          );
+        } else {
+          projectFilter = allProject;
+        }
+        allProjectWrapper.innerHTML = "";
+        for (let i = 0; i < projectFilter.length; i++) {
+          const url = projectFilter[i].url;
+          const image = projectFilter[i].image;
+          const project_name = projectFilter[i].project_name;
+          const project_by = projectFilter[i].project_by;
+          allProjectWrapper.innerHTML += `
+            <a href="${url}" class="project-item">
+              <div class="project-item-img">
+                <img src="${image}" alt="Project" />
+              </div>
+              <div class="project-item-info">
+                <div class="project-name">${project_name}</div>
+                <div class="project-by">โดย ${project_by}</div>
+              </div>
+            </a>
+          `;
+        }
+      }
+      getAllProject();
+
+      const pastProject = [
+        {
+          id: 1,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "BIBURY VILLAGE",
+          project_by: "The One Estate",
+        },
+        {
+          id: 2,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "KEN ATTITUDE RATTANATHIBET",
+          project_by: "The One Estate",
+        },
+        {
+          id: 3,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "The UNIQUE",
+          project_by: "Tenthai",
+        },
+        {
+          id: 4,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "BIBURY VILLAGE",
+          project_by: "The One Estate",
+        },
+        {
+          id: 5,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "KEN ATTITUDE RATTANATHIBET",
+          project_by: "The One Estate",
+        },
+        {
+          id: 6,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "The UNIQUE",
+          project_by: "Tenthai",
+        },
+        {
+          id: 7,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "BIBURY VILLAGE",
+          project_by: "The One Estate",
+        },
+        {
+          id: 8,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "KEN ATTITUDE RATTANATHIBET",
+          project_by: "The One Estate",
+        },
+        {
+          id: 9,
+          url: "{url}project.html?id={id}",
+          image: "{url}media/{resize}",
+          project_name: "The UNIQUE",
+          project_by: "Tenthai",
+        },
+      ];
+      function getPastProject(filter = "") {
+        const pastProjectWrapper = document.querySelector(
+          ".past-project-items-wrapper"
+        );
+        let projectFilter = [];
+        if (filter) {
+          projectFilter = pastProject.filter(
+            (project) => project.project_by === filter
+          );
+        } else {
+          projectFilter = pastProject;
+        }
+        pastProjectWrapper.innerHTML = "";
+        for (let i = 0; i < projectFilter.length; i++) {
+          const url = projectFilter[i].url;
+          const image = projectFilter[i].image;
+          const project_name = projectFilter[i].project_name;
+          const project_by = projectFilter[i].project_by;
+          pastProjectWrapper.innerHTML += `
+            <a href="${url}" class="project-item">
+              <div class="project-item-img">
+                <img src="${image}" alt="Project" />
+              </div>
+              <div class="project-item-info">
+                <div class="project-name">${project_name}</div>
+                <div class="project-by">โดย ${project_by}</div>
+              </div>
+            </a>
+          `;
+        }
+      }
+      getPastProject();
+    </script>
+  </body>
+</html>
